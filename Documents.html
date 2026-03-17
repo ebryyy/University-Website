@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student documents and downloads">
+  <meta name="keywords" content="Documents, Downloads, Student">
+  <meta name="author" content="Ebru Çelik">
+  <title>Documents</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #212529;
+    }
+
+    .wrapper {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      width: 260px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-left: 20px;
+      margin-top: 20px;
+    }
+
+    .logo-container img {
+      width: 150px;
+      height: auto;
+    }
+
+    .logo-container span {
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .nav-link {
+      display: block;
+      text-decoration: none;
+      color: #000;
+      margin: 12px 0;
+      font-size: 1.3rem;
+      text-indent: 15px;
+      line-height: 38px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+	  font-size: 1.6rem;
+    }
+
+    .nav-link:hover {
+      color: #bf1013;
+    }
+	
+	.dropdown {
+	  position: relative;
+	}
+
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  left: 0; 
+	  top: 100%;
+	  background-color: #f9f9f9;
+	  min-width: 160px;
+	  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+	  z-index: 1;
+	}
+
+	.dropdown:hover .dropdown-content {
+	  display: block;
+	}
+
+	.dropdown-content a {
+	  display: block;
+	  padding: 10px 14px;
+	  color: #000;
+	  text-decoration: none;
+	  font-size: 1.1rem;
+	}
+
+	.dropdown-content a:hover {
+	  background-color: #f1f1f1;
+	  color: #bf1013;
+	}
+
+    main {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px 50px;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 20px;
+    }
+	
+	h2,h3,h4 {
+      font-size: 1.5rem;
+	  color: #bf1013;
+      margin-bottom: 20px;
+    }
+
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 15px 0;
+    }
+
+    .download-link {
+      text-decoration: none;
+      color: #000;
+      font-size: 1.1rem;
+    }
+
+    .download-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img/logo.png" alt="ESTÜ Logo">
+      <span>ESKİŞEHİR TECHNICAL UNIVERSITY</span>
+    </div>
+  </header>
+
+  <div class="wrapper">
+	<nav>
+	  <a class="nav-link" href="home.html">Home</a>
+	  <a class="nav-link" href="university.html">University</a>
+	  <a class="nav-link" href="academics.html">Academics</a>
+
+	  <div class="dropdown">
+		<a class="nav-link active" href="students.html">Students</a>
+		<div class="dropdown-content">
+		  <a href="login.html">Login</a>
+		  <a href="documents.html">Documents</a>
+		</div>
+	  </div>
+
+	  <a class="nav-link" href="campuslife.html">Campus Life</a>
+	</nav>
+
+    <main>
+      <header>
+        <h1>Student Documents</h1>
+      </header>
+
+      <section>
+		<h2>Academic Calendar</h2>
+        <ul>
+          <li><a class="download-link" href="docs/2023-2024.pdf" download> 2023-2024 Academic Calendar</a></li>
+          <li><a class="download-link" href="docs/2024-2025.pdf" download> 2024-2025 Academic Calendar</a></li>
+		</ul>
+		<h3>Internship</h3>
+		<ul>
+          <li><a class="download-link" href="docs/Internship.pdf" download> Internship Guide</a></li>
+          <li><a class="download-link" href="docs/CompulsoryInternshipExemptionPetition.doc" download> Compulsory Internship Exemption Petition</a></li>
+		</ul>
+		<h4>Course Catalog</h4>
+		<ul>
+          <li><a class="download-link" href="docs/CourseCatalog.pdf" download> Course Catalog<a></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ebru Çelik</p>
+  </footer>
+</body>
+</html>
+

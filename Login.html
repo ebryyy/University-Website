@@ -1,0 +1,238 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student login page">
+  <meta name="keywords" content="Login, Student, University">
+  <meta name="author" content="Ebru Çelik">
+  <title>Login</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #212529;
+    }
+
+    .wrapper {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      width: 260px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-left: 20px;
+      margin-top: 20px;
+    }
+
+    .logo-container img {
+      width: 150px;
+      height: auto;
+    }
+
+    .logo-container span {
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .nav-link {
+      display: block;
+      text-decoration: none;
+      color: #000;
+      margin: 12px 0;
+      font-size: 1.3rem;
+      text-indent: 15px;
+      line-height: 38px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+	  font-size: 1.6rem;
+    }
+
+    .nav-link:hover {
+      color: #bf1013;
+    }
+	
+	.dropdown {
+	  position: relative;
+	}
+
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  left: 0; 
+	  top: 100%;
+	  background-color: #f9f9f9;
+	  min-width: 160px;
+	  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+	  z-index: 1;
+	}
+
+	.dropdown:hover .dropdown-content {
+	  display: block;
+	}
+
+	.dropdown-content a {
+	  display: block;
+	  padding: 10px 14px;
+	  color: #000;
+	  text-decoration: none;
+	  font-size: 1.1rem;
+	}
+
+	.dropdown-content a:hover {
+	  background-color: #f1f1f1;
+	  color: #bf1013;
+	}
+
+	main {
+	  flex: 1;
+	  background-color: #fff;
+	  padding: 40px 50px;
+
+	  display: flex;
+	  flex-direction: column;
+	  align-items: center;
+	}
+
+	header h1 {
+	  font-size: 2.1rem;
+	  margin-bottom: 30px;
+	  margin-right: 250px;
+	  text-align: center;
+	}
+
+	form {
+	  max-width: 400px;
+	  width: 100%;
+	  margin: 0 auto;
+	  margin-left: 250px; 
+	  padding: 20px;
+	  border: 1px solid #ccc;
+	  border-radius: 5px;
+	  background-color: #f9f9f9;
+	  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	}
+
+    label, input {
+      display: block;
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    input[type="submit"] {
+      background-color: #730507;
+      color: white;
+      padding: 10px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #730507;
+    }
+	
+	.forgot-password {
+	  margin-top: 10px;
+	  text-align: center;
+	  font-size: 0.95rem;
+	  color: #730507;
+	  cursor: pointer;
+	  transition: color 0.3s ease;
+	}
+
+	.forgot-password:hover {
+	  color: ##bf1013;
+	  text-decoration: underline;
+	}
+
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img/logo.png" alt="ESTÜ Logo">
+      <span>ESKİŞEHİR TECHNICAL UNIVERSITY</span>
+    </div>
+  </header>
+
+  <div class="wrapper">
+	<nav>
+	  <a class="nav-link" href="home.html">Home</a>
+	  <a class="nav-link" href="university.html">University</a>
+	  <a class="nav-link" href="academics.html">Academics</a>
+
+	  <div class="dropdown">
+		<a class="nav-link active" href="students.html">Students</a>
+		<div class="dropdown-content">
+		  <a href="login.html">Login</a>
+		  <a href="documents.html">Documents</a>
+		</div>
+	  </div>
+
+	  <a class="nav-link" href="campuslife.html">Campus Life</a>
+	</nav>
+
+    <main>
+      <header>
+        <h1>Student Login</h1>
+      </header>
+
+      <form action="home.html" method="post">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+        <input type="submit" value="Login">
+		
+		<p class="forgot-password">Forgot Password?</p>
+      </form>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ebru Çelik</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic units of the university">
+  <meta name="keywords" content="Faculties, Institutes, Vocational Schools">
+  <meta name="author" content="Ebru Çelik">
+  <title>Academics</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #212529;
+    }
+
+    .wrapper {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      width: 260px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-left: 20px;
+      margin-top: 20px;
+    }
+
+    .logo-container img {
+      width: 150px;
+      height: auto;
+    }
+
+    .logo-container span {
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .nav-link {
+      display: block;
+      text-decoration: none;
+      color: black;
+      margin: 12px 0;
+      font-size: 1.3rem;
+      text-indent: 15px;
+      line-height: 38px;
+    }
+
+    .nav-link:hover {
+      color: #bf1013;
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+	  font-size: 1.6rem;
+    }
+	.dropdown {
+	  position: relative;
+	}
+
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  left: 0; 
+	  top: 100%;
+	  background-color: #f9f9f9;
+	  min-width: 160px;
+	  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+	  z-index: 1;
+	}
+
+	.dropdown:hover .dropdown-content {
+	  display: block;
+	}
+
+	.dropdown-content a {
+	  display: block;
+	  padding: 10px 14px;
+	  color: #000;
+	  text-decoration: none;
+	  font-size: 1.1rem;
+	}
+
+	.dropdown-content a:hover {
+	  background-color: #f1f1f1;
+	  color: #bf1013;
+	}
+
+    main {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px 50px;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 30px;
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+      font-size: 1.0rem;
+    }
+
+    th {
+      background-color: #f0f0f0;
+    }
+
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img/logo.png" alt="ESTÜ Logo">
+      <span>ESKİŞEHİR TECHNICAL UNIVERSITY</span>
+    </div>
+  </header>
+
+  <div class="wrapper">
+	<nav>
+	  <a class="nav-link" href="home.html">Home</a>
+	  <a class="nav-link" href="university.html">University</a>
+	  <a class="nav-link active" href="academics.html">Academics</a>
+
+	  <div class="dropdown">
+		<a class="nav-link" href="students.html">Students</a>
+		<div class="dropdown-content">
+		  <a href="login.html">Login</a>
+		  <a href="documents.html">Documents</a>
+		</div>
+	  </div>
+
+	  <a class="nav-link" href="campuslife.html">Campus Life</a>
+	</nav>
+
+    <main>
+      <header>
+        <h1>Academic Units</h1>
+      </header>
+
+      <section>
+        <h2>Faculties</h2>
+        <table>
+          <thead>
+            <tr><th>Faculty Name</th><th>Departments</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Faculty of Engineering</td><td>Computer Engineering, Electrical Engineering, Civil Engineering, Mechanical Engineering, Enviromental Engineering, Materials Science & Engineering</td></tr>
+            <tr><td>Faculty of Aviation and Astronautics</td><td>Pilotage, Aerospace Engineering</td></tr>
+            <tr><td>Faculty of Architecture and Design</td><td>Architecture, Textile and Fashion Design, Interior Architecture</td></tr>
+            <tr><td>Faculty of Science</td><td>Biology, Chemistry, Mathematics, Statistics, Physics</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Institutes</h2>
+        <table>
+          <thead>
+            <tr><th>Institute Name</th><th>Programs</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Graduate School of Education</td><td>Department of Mathematics-Master's Degree with Thesis, Department of Biology-Master's with Thesis, Department of Computer Engineering-Master's Degree with Thesis, Department of Civil Engineering-Master's Degree with Thesis, Department of Electrical Engineering-Master's Degree with Thesis</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Vocational Schools</h2>
+        <table>
+          <thead>
+            <tr><th>School Name</th><th>Programs</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Porsuk Vocational School</td><td>Graphic Design Program, Building Inspection Program, Radio and Television Technology Program</td></tr>
+            <tr><td>Vocational School of Transportation</td><td>Logistics Program, Civil Aviation Cabin Services Program, Rail Systems Machinist Program</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ebru Çelik</p>
+  </footer>
+</body>
+</html>

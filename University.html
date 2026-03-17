@@ -1,0 +1,287 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Information about our university">
+  <meta name="keywords" content="University, About, Staff, Students">
+  <meta name="author" content="Ebru Çelik">
+  <title>About Our University</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #212529;
+    }
+
+    .wrapper {
+      display: flex;
+      flex: 1;
+    }
+
+    nav {
+      width: 260px;
+      background-color: #ffffff;
+      padding: 30px 20px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-left: 20px;
+      margin-top: 20px;
+    }
+
+    .logo-container img {
+      width: 150px;
+      height: auto;
+    }
+
+    .logo-container span {
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .nav-link {
+      display: block;
+      text-decoration: none;
+      color: #000;
+      margin: 12px 0;
+      font-size: 1.3rem;
+      text-indent: 15px;
+      line-height: 38px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+	  font-size: 1.6rem;
+    }
+
+    .nav-link:hover {
+      color: #bf1013;
+    }
+
+	.dropdown {
+	  position: relative;
+	}
+
+	.dropdown-content {
+	  display: none;
+	  position: absolute;
+	  left: 0; 
+	  top: 100%;
+	  background-color: #f9f9f9;
+	  min-width: 160px;
+	  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+	  z-index: 1;
+	}
+
+	.dropdown:hover .dropdown-content {
+	  display: block;
+	}
+
+	.dropdown-content a {
+	  display: block;
+	  padding: 10px 14px;
+	  color: #000;
+	  text-decoration: none;
+	  font-size: 1.1rem;
+	}
+
+	.dropdown-content a:hover {
+	  background-color: #f1f1f1;
+	  color: #bf1013;
+	}
+	
+    main {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px 50px;
+    }
+
+    .image-box {
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      text-align: center;
+    }
+
+	.image-box img {
+	  max-width: 100%;
+	  border-radius: 8px;
+	  transition: opacity 0.3s ease;
+	}
+	.image-box img:hover {
+	  opacity: 0.6;
+	}
+
+	.info-grid {
+	  display: flex;
+	  justify-content: center;
+	  gap: 30px;
+	  margin-top: 30px;
+	  flex-wrap: wrap;
+	}
+
+	.info-card {
+	  background-color: #fff;
+	  border: 1px solid #ddd;
+	  padding: 20px;
+	  border-radius: 8px;
+	  width: 300px;
+	  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+	  text-align: left;
+	  position: relative;
+	}
+
+	.info-card h2 {
+	  font-size: 1.3rem;
+	  margin-bottom: 10px;
+	}
+
+	.toggle-box {
+	  display: none;
+	}
+
+	.hidden-text {
+	  display: none;
+	  margin-top: 10px;
+	}
+
+	.toggle-box:checked + .hidden-text {
+	  display: block;
+	}
+
+	.toggle-label {
+	  display: block;
+	  margin-top: 15px;
+	  background-color: #f1f1f1;
+	  padding: 8px 12px;
+	  border-radius: 5px;
+	  text-align: center;
+	  cursor: pointer;
+	  font-weight: bold;
+	}
+
+	.toggle-content {
+	  display: none;
+	  font-size: 1.1rem;
+	  margin-top: 15px;
+	  line-height: 1.6;
+	}
+
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background-color: #f9f9f9;
+      border-top: 1px solid #ccc;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img/logo.png" alt="ESTÜ Logo">
+      <span>ESKİŞEHİR TECHNICAL UNIVERSITY</span>
+    </div>
+  </header>
+
+  <div class="wrapper">
+	<nav>
+	  <a class="nav-link" href="home.html">Home</a>
+	  <a class="nav-link active" href="university.html">University</a>
+	  <a class="nav-link" href="academics.html">Academics</a>
+
+	  <div class="dropdown">
+		<a class="nav-link" href="students.html">Students</a>
+		<div class="dropdown-content">
+		  <a href="login.html">Login</a>
+		  <a href="documents.html">Documents</a>
+		</div>
+	  </div>
+
+	  <a class="nav-link" href="campuslife.html">Campus Life</a>
+	</nav>
+
+	<main>
+	  <h1 style="text-align: center; margin-bottom: 30px;">About Our University</h1>
+
+	  <div class="image-box">
+		<img src="img/university2.jpeg" alt="University Image">
+	  </div>
+
+	  <div class="info-grid">
+		<div class="info-card">
+		  <h2>About Us</h2>
+		  <hr>
+		  <p>Established on May 18, 2018, Eskişehir Technical University consists of 5 Faculties, 2 Vocational Schools, 1 College, 3 Institutes and 6 Research and Application Centers in 3 campuses located in the center of Eskişehir.</p>
+
+		  <input type="checkbox" id="toggle1" class="toggle-box">
+		  <div class="hidden-text">
+			<p>Gazipaşa Mahallesi, Eskişehir Teknik Üniversitesi İki Eylül Kampüsü 26555,<br>Tepebaşı/ESKİŞEHİR<br>
+			+90 222 213 77 77<br>info@eskisehir.edu.tr</p>
+		  </div>
+		  <label class="toggle-label" for="toggle1">Show less/more</label>
+		</div>
+
+		<div class="info-card">
+		  <h2>Numbers of Students and Staff</h2>
+		  <hr>
+		  <p>Total Number of Students: 14235<br>Total Number of Staff: 1608</p>
+
+		  <input type="checkbox" id="toggle2" class="toggle-box">
+		  <div class="hidden-text">
+			<p>
+			  Faculty of Engineering: 2904<br>
+			  Faculty of Science: 1162<br>
+			  Faculty of Aeronautics and Astronautics: 1103<br>
+			  ...
+			</p>
+		  </div>
+		  <label class="toggle-label" for="toggle2">Show less/more</label>
+		</div>
+
+		<div class="info-card">
+		  <h2>Administrative Units</h2>
+		  <hr>
+		  <p>Total Number of Administrative: 878</p>
+
+		  <input type="checkbox" id="toggle3" class="toggle-box">
+		  <div class="hidden-text">
+			<ul>
+			  <li>Student Affairs Department Presidency</li>
+			  <li>Legal Counsel Office</li>
+			  <li>Information Processing Department Presidency</li>
+			  <li>...</li>
+			</ul>
+		  </div>
+		  <label class="toggle-label" for="toggle3">Show less/more</label>
+		</div>
+	  </div>
+	</main>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ebru Çelik</p>
+  </footer>
+</body>
+</html>
